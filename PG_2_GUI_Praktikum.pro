@@ -11,11 +11,15 @@ SOURCES += \
     main.cpp \
     guiverwaltung.cpp \
     personalverwaltung.cpp \
+    persondialog.cpp \
+    personwindow.cpp \
     ranger.cpp \
     reptil.cpp \
     saeugetier.cpp \
     tier.cpp \
+    tierdialog.cpp \
     tierverwaltung.cpp \
+    tierwindow.cpp \
     verwaltung.cpp \
     vogel.cpp \
     wissenschaftler.cpp
@@ -24,17 +28,25 @@ HEADERS += \
     angestellter.h \
     guiverwaltung.h \
     personalverwaltung.h \
+    persondialog.h \
+    personwindow.h \
     ranger.h \
     reptil.h \
     saeugetier.h \
     tier.h \
+    tierdialog.h \
     tierverwaltung.h \
+    tierwindow.h \
     verwaltung.h \
     vogel.h \
     wissenschaftler.h
 
 FORMS += \
-    guiverwaltung.ui
+    guiverwaltung.ui \
+    persondialog.ui \
+    personwindow.ui \
+    tierdialog.ui \
+    tierwindow.ui
 
 # Default rules for deployment.
 qnx: target.path = /tmp/$${TARGET}/bin

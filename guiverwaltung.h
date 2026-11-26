@@ -5,7 +5,7 @@
 #include <tierverwaltung.h>
 #include <personalverwaltung.h>
 
-QT_BEGIN_NAMESPACE
+QT_BEGIN_NAMESPACE //k
 namespace Ui {
 class guiverwaltung;
 }
