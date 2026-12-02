@@ -22,6 +22,26 @@ void Ranger::CSVline(QTextStream &outputFilestream)
         outputFilestream<<"\n";
 }
 
+QString Ranger::revier() const
+{
+    return m_revier;
+}
+
+void Ranger::setRevier(const QString &newRevier)
+{
+    m_revier = newRevier;
+}
+
+QString Ranger::einsatzbereich() const
+{
+    return m_einsatzbereich;
+}
+
+void Ranger::setEinsatzbereich(const QString &newEinsatzbereich)
+{
+    m_einsatzbereich = newEinsatzbereich;
+}
+
 
 Ranger::Ranger(const QString &revier, const QString &einsatzbereich, const QString &nachname, const QString &vorname, int personalnummer, int stundenzahl, double gehalt, Angestellter::AngestellterType zeichen) : Angestellter(nachname, vorname, personalnummer, stundenzahl, gehalt, zeichen),
     m_revier(revier),

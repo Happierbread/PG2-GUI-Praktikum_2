@@ -11,6 +11,12 @@ public:
     QString PersonalenAnzeigen();
 
     virtual void CSVline(QTextStream &outputFilestream);
+    QString revier() const;
+    void setRevier(const QString &newRevier);
+
+    QString einsatzbereich() const;
+    void setEinsatzbereich(const QString &newEinsatzbereich);
+
 private:
     QString m_revier;
     QString m_einsatzbereich;

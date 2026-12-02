@@ -11,6 +11,12 @@ public:
 
     QString PersonalenAnzeigen();
     virtual void CSVline(QTextStream &outputFilestream);
+    QString abteilung() const;
+    void setAbteilung(const QString &newAbteilung);
+
+    QString buero() const;
+    void setBuero(const QString &newBuero);
+
 private:
     QString m_abteilung;
     QString m_buero;

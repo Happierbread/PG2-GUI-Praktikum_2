@@ -38,3 +38,23 @@ void Wissenschaftler::CSVline(QTextStream &outputFilestream)
         outputFilestream<<m_anzahlStudien<<",";
         outputFilestream<<"\n";
     }
+
+QString Wissenschaftler::fachgebiet() const
+{
+    return m_fachgebiet;
+}
+
+void Wissenschaftler::setFachgebiet(const QString &newFachgebiet)
+{
+    m_fachgebiet = newFachgebiet;
+}
+
+int Wissenschaftler::anzahlStudien() const
+{
+    return m_anzahlStudien;
+}
+
+void Wissenschaftler::setAnzahlStudien(int newAnzahlStudien)
+{
+    m_anzahlStudien = newAnzahlStudien;
+}

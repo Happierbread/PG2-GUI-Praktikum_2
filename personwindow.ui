@@ -42,17 +42,56 @@
     </rect>
    </property>
   </widget>
-  <widget class="QPushButton" name="OK_Personenverwaltung">
+  <widget class="QPushButton" name="Push_ok">
    <property name="geometry">
     <rect>
-     <x>250</x>
+     <x>60</x>
      <y>620</y>
-     <width>90</width>
-     <height>29</height>
+     <width>131</width>
+     <height>41</height>
     </rect>
    </property>
    <property name="text">
     <string>OK</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="Push_neu">
+   <property name="geometry">
+    <rect>
+     <x>220</x>
+     <y>620</y>
+     <width>131</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Neu</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="Push_Loeschen">
+   <property name="geometry">
+    <rect>
+     <x>390</x>
+     <y>620</y>
+     <width>131</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Loeschen</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="Push_Reffresh">
+   <property name="geometry">
+    <rect>
+     <x>420</x>
+     <y>40</y>
+     <width>131</width>
+     <height>29</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Refresh</string>
    </property>
   </widget>
  </widget>

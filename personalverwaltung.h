@@ -17,10 +17,12 @@ public:
     void CreateVerwaltung(const QString &abteilung, const QString &buero, const QString &nachname,
     const QString &vorname, int personalnummer, int stundenzahl, double gehalt,Angestellter::AngestellterType zeichen);
     QVector<QString> PersonalenRefresh() const;
+    void Personaldelete(int index);
     void CSVSpeichern() const ;
     void CSVLaden();
-private:
+
      QVector<Angestellter*> AngestellterListe;
+
 };
 
 #endif // PERSONALVERWALTUNG_H

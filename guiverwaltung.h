@@ -19,27 +19,26 @@ public:
     explicit guiverwaltung(QWidget *parent = nullptr);
     ~guiverwaltung() override;
 private slots:
-    //tier
-    void On_Sauegetier_Clicked();
-    void On_Reptil_Clicked();
-    void On_Vogel_Clicked();
-    void On_TierSpeichern_Clicked();
-    void On_TierLaden_Clicked();
-    void On_TierRefresh_Clicked();
-    void Clear_NormalTiere();
+    void On_Tierwindow_Clicked();
+    void On_Personalwindow_Clicked();
 
-    //personal
-    void On_Ranger_Clicked();
-    void On_Verwaltung_Clicked();
-    void On_Wissenschaftler_Clicked();
-    void On_CSVSpeichern_Clicked();
-    void On_CSVLaden_Clicked();
-    void On_PersonenRefresh_Clicked() ;
-    void Clear_Personal();
+    //tier
+    // void On_TierSpeichern_Clicked();
+    // void On_TierLaden_Clicked();
+    // void On_TierRefresh_Clicked();
+    // void Clear_NormalTiere();
+
+    // //personal
+    // void On_Ranger_Clicked();
+    // void On_Verwaltung_Clicked();
+    // void On_Wissenschaftler_Clicked();
+    // void On_CSVSpeichern_Clicked();
+    // void On_CSVLaden_Clicked();
+    // void On_PersonenRefresh_Clicked() ;
+    // void Clear_Personal();
 
 private:
     Ui::guiverwaltung *ui;
-    Tierverwaltung m_tierverwaltung;
     Personalverwaltung m_personalverwaltung;
 };
 #endif // GUIVERWALTUNG_H

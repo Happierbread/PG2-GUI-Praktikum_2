@@ -44,6 +44,12 @@ QVector<QString> Personalverwaltung::PersonalenRefresh() const
     return AllePersonalen;
 }
 
+void Personalverwaltung::Personaldelete(int index)
+{
+    delete AngestellterListe[index];
+    AngestellterListe.erase(AngestellterListe.begin()+index);
+}
+
 void Personalverwaltung::CSVSpeichern() const
 {
     QFile file("PersonalenListe.csv");
@@ -104,6 +110,6 @@ void Personalverwaltung::CSVLaden()
     }
     }
 }
-    // RANGER = 1,
-    //     VERWALTUNG=2,
-    //     WISSENSCHAFTLER =3
+    // RANGER = 0,
+    //     VERWALTUNG=1,
+    //     WISSENSCHAFTLER =2

@@ -54,6 +54,36 @@ void Reptil::deserialize(ifstream&eingabe)
 
 }
 
+bool Reptil::giftig() const
+{
+    return m_giftig;
+}
+
+double Reptil::optimaleTemperatur() const
+{
+    return m_optimaleTemperatur;
+}
+
+bool Reptil::wechselwarm() const
+{
+    return m_wechselwarm;
+}
+
+void Reptil::setGiftig(bool newGiftig)
+{
+    m_giftig = newGiftig;
+}
+
+void Reptil::setOptimaleTemperatur(double newOptimaleTemperatur)
+{
+    m_optimaleTemperatur = newOptimaleTemperatur;
+}
+
+void Reptil::setWechselwarm(bool newWechselwarm)
+{
+    m_wechselwarm = newWechselwarm;
+}
+
 
 
 

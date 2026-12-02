@@ -23,10 +23,10 @@
     </rect>
    </property>
   </widget>
-  <widget class="QPushButton" name="OK_TierWindow">
+  <widget class="QPushButton" name="Push_ok">
    <property name="geometry">
     <rect>
-     <x>420</x>
+     <x>80</x>
      <y>650</y>
      <width>121</width>
      <height>41</height>
@@ -53,6 +53,45 @@
    </property>
    <property name="text">
     <string>Alle Tiere:</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="Push_neu">
+   <property name="geometry">
+    <rect>
+     <x>260</x>
+     <y>650</y>
+     <width>121</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Neu</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="Push_Loeschen">
+   <property name="geometry">
+    <rect>
+     <x>430</x>
+     <y>650</y>
+     <width>121</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Loeschen</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="Push_Refresh">
+   <property name="geometry">
+    <rect>
+     <x>420</x>
+     <y>30</y>
+     <width>121</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Refresh</string>
    </property>
   </widget>
  </widget>

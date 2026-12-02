@@ -12,17 +12,26 @@ private:
     bool m_gefaehrdet;
     bool m_raubtier;
     int m_anzahl=0;
-protected:
-    int zeichen;
+
 
 
 public:
+    int zeichen;
     Tier(const string &bezeichnung, bool gefaehrdet, bool raubtier, int anzahl, int zeichen);
     virtual string TiereAnzeigen();
     virtual ~Tier();
     virtual void serialize(ofstream& ausgabe)=0;
     virtual void deserialize(ifstream& eingabe)=0;
     void setZeichen(int newZeichen);
+    string bezeichnung() const;
+    bool gefaehrdet() const;
+
+    bool raubtier() const;
+    int anzahl() const;
+    void setBezeichnung(const string &newBezeichnung);
+    void setGefaehrdet(bool newGefaehrdet);
+    void setRaubtier(bool newRaubtier);
+    void setAnzahl(int newAnzahl);
 };
 
 #endif // TIER_H

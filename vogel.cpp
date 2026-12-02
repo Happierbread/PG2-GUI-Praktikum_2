@@ -45,5 +45,35 @@ void Vogel::deserialize(ifstream&eingabe){
     eingabe.read((char*)&m_zugvogel, sizeof(m_zugvogel));
 }
 
+bool Vogel::zugvogel() const
+{
+    return m_zugvogel;
+}
+
+double Vogel::flugreichweite() const
+{
+    return m_flugreichweite;
+}
+
+double Vogel::fluegelspannweite() const
+{
+    return m_fluegelspannweite;
+}
+
+void Vogel::setZugvogel(bool newZugvogel)
+{
+    m_zugvogel = newZugvogel;
+}
+
+void Vogel::setFlugreichweite(double newFlugreichweite)
+{
+    m_flugreichweite = newFlugreichweite;
+}
+
+void Vogel::setFluegelspannweite(double newFluegelspannweite)
+{
+    m_fluegelspannweite = newFluegelspannweite;
+}
+
 
 

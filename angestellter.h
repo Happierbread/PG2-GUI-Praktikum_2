@@ -6,9 +6,9 @@ class Angestellter
 {
 public:
     enum AngestellterType{
-        RANGER = 1,
-        VERWALTUNG=2,
-        WISSENSCHAFTLER =3
+        RANGER = 0,
+        VERWALTUNG=1,
+        WISSENSCHAFTLER =2
     };
     Angestellter(const QString &nachname, const QString &vorname,
     int personalnummer, int stundenzahl, double gehalt, AngestellterType zeichen);
@@ -28,13 +28,26 @@ public:
 
     AngestellterType getZeichen() const;
 
+    void setNachname(const QString &newNachname);
+
+    void setVorname(const QString &newVorname);
+
+    void setPersonalnummer(int newPersonalnummer);
+
+    void setStundenzahl(int newStundenzahl);
+
+    void setGehalt(double newGehalt);
+
+    void setZeichen(AngestellterType newZeichen);
+    AngestellterType zeichen;
+
 private:
     QString m_nachname;
     QString m_vorname;
     int m_personalnummer;
     int m_stundenzahl;
     double gehalt;
-    AngestellterType zeichen;
+
 };
 
 #endif // ANGESTELLTER_H

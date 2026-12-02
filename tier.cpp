@@ -4,6 +4,48 @@
 #include <sstream>
 using namespace std;
 
+string Tier::bezeichnung() const
+{
+    return m_bezeichnung;
+}
+
+bool Tier::gefaehrdet() const
+{
+    return m_gefaehrdet;
+}
+
+
+
+bool Tier::raubtier() const
+{
+    return m_raubtier;
+}
+
+int Tier::anzahl() const
+{
+    return m_anzahl;
+}
+
+void Tier::setBezeichnung(const string &newBezeichnung)
+{
+    m_bezeichnung = newBezeichnung;
+}
+
+void Tier::setGefaehrdet(bool newGefaehrdet)
+{
+    m_gefaehrdet = newGefaehrdet;
+}
+
+void Tier::setRaubtier(bool newRaubtier)
+{
+    m_raubtier = newRaubtier;
+}
+
+void Tier::setAnzahl(int newAnzahl)
+{
+    m_anzahl = newAnzahl;
+}
+
 Tier::Tier(const string &bezeichnung, bool gefaehrdet, bool raubtier, int anzahl, int zeichen) : m_bezeichnung(bezeichnung),
     m_gefaehrdet(gefaehrdet),
     m_raubtier(raubtier),

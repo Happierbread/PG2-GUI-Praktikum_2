@@ -50,5 +50,35 @@ void Saeugetier::deserialize(ifstream& eingabe)
 
 }
 
+bool Saeugetier::rudelTier() const
+{
+    return m_rudelTier;
+}
+
+int Saeugetier::tragzeit() const
+{
+    return m_tragzeit;
+}
+
+double Saeugetier::durschnittsgewicht() const
+{
+    return m_durschnittsgewicht;
+}
+
+void Saeugetier::setRudelTier(bool newRudelTier)
+{
+    m_rudelTier = newRudelTier;
+}
+
+void Saeugetier::setTragzeit(int newTragzeit)
+{
+    m_tragzeit = newTragzeit;
+}
+
+void Saeugetier::setDurschnittsgewicht(double newDurschnittsgewicht)
+{
+    m_durschnittsgewicht = newDurschnittsgewicht;
+}
+
 
 

@@ -17,7 +17,7 @@
    <widget class="QLabel" name="NationalLabel">
     <property name="geometry">
      <rect>
-      <x>110</x>
+      <x>140</x>
       <y>180</y>
       <width>781</width>
       <height>131</height>

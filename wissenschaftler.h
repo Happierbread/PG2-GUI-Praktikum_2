@@ -11,6 +11,12 @@ public:
 
     QString PersonalenAnzeigen();
     virtual void CSVline(QTextStream &outputFilestream);
+    QString fachgebiet() const;
+    void setFachgebiet(const QString &newFachgebiet);
+
+    int anzahlStudien() const;
+    void setAnzahlStudien(int newAnzahlStudien);
+
 private:
     QString m_fachgebiet;
     int m_anzahlStudien;

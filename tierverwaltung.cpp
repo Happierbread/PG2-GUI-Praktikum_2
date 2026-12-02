@@ -33,6 +33,7 @@ vector<string> Tierverwaltung::refresh()
 
 void Tierverwaltung::BinaerSpeichern()
 {
+
         string dateiname;
         dateiname= "Tierliste.txt";
         ofstream ausgabe;
@@ -68,6 +69,13 @@ void Tierverwaltung::BinaerLaden()
         }
         eingabe.close();
     }
+}
+
+void Tierverwaltung::tierdelete(int index)
+{
+
+    delete TierListe[index];
+    TierListe.erase(TierListe.begin()+ index);
 }
 
 

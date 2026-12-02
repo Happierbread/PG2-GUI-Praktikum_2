@@ -46,6 +46,36 @@ double Angestellter::getGehalt() const
     return gehalt;
 }
 
+void Angestellter::setNachname(const QString &newNachname)
+{
+    m_nachname = newNachname;
+}
+
+void Angestellter::setVorname(const QString &newVorname)
+{
+    m_vorname = newVorname;
+}
+
+void Angestellter::setPersonalnummer(int newPersonalnummer)
+{
+    m_personalnummer = newPersonalnummer;
+}
+
+void Angestellter::setStundenzahl(int newStundenzahl)
+{
+    m_stundenzahl = newStundenzahl;
+}
+
+void Angestellter::setGehalt(double newGehalt)
+{
+    gehalt = newGehalt;
+}
+
+void Angestellter::setZeichen(AngestellterType newZeichen)
+{
+    zeichen = newZeichen;
+}
+
 Angestellter::AngestellterType Angestellter::getZeichen() const
 {
     return zeichen;

@@ -19,6 +19,26 @@ void Verwaltung::CSVline(QTextStream &outputFilestream)
         outputFilestream<<"\n";
     }
 
+QString Verwaltung::abteilung() const
+{
+    return m_abteilung;
+}
+
+void Verwaltung::setAbteilung(const QString &newAbteilung)
+{
+    m_abteilung = newAbteilung;
+}
+
+QString Verwaltung::buero() const
+{
+    return m_buero;
+}
+
+void Verwaltung::setBuero(const QString &newBuero)
+{
+    m_buero = newBuero;
+}
+
 
 Verwaltung::Verwaltung(const QString &abteilung, const QString &buero, const QString &nachname, const QString &vorname, int personalnummer, int stundenzahl, double gehalt, Angestellter::AngestellterType zeichen) : Angestellter(nachname, vorname, personalnummer, stundenzahl, gehalt, zeichen),
     m_abteilung(abteilung),

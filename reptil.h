@@ -10,6 +10,18 @@ public:
     string TiereAnzeigen();
     void serialize(ofstream& ausgabe);
     void deserialize(ifstream&);
+    bool giftig() const;
+
+    double optimaleTemperatur() const;
+
+    bool wechselwarm() const;
+
+    void setGiftig(bool newGiftig);
+
+    void setOptimaleTemperatur(double newOptimaleTemperatur);
+
+    void setWechselwarm(bool newWechselwarm);
+
 private:
     bool m_giftig;
     double m_optimaleTemperatur;

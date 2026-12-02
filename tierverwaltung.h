@@ -2,6 +2,8 @@
 #define TIERVERWALTUNG_H
 #include <tier.h>
 #include <vector>
+#include "json.hpp"
+using namespace nlohmann;
 
 class Tierverwaltung
 {
@@ -18,9 +20,10 @@ public:
     vector<string> refresh();
     void BinaerSpeichern();
     void BinaerLaden();
+    void tierdelete(int index);
 
-private:
     vector<Tier*> TierListe;
+
 };
 
 #endif // TIERVERWALTUNG_H
