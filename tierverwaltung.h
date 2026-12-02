@@ -18,8 +18,8 @@ public:
     void createVoegel(bool zugvogel, double flugreichweite, double fluegelspannweite,
     const string &bezeichnung, bool gefaehrdet, bool raubtier, int anzahl, int zeichen);
     vector<string> refresh();
-    void BinaerSpeichern();
-    void BinaerLaden();
+    void JSONSpeichern();
+    void JSONLaden();
     void tierdelete(int index);
 
     vector<Tier*> TierListe;

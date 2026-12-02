@@ -2,6 +2,14 @@
 #define PERSONALVERWALTUNG_H
 #include <angestellter.h>
 #include <QVector>
+#include <QTextStream>
+#include <QFile>
+#include <QJsonArray>
+#include <QJsonDocument>
+#include <QJsonObject>
+#include <QDebug>
+#include <json.hpp>
+using namespace nlohmann;
 using namespace std;
 class Personalverwaltung
 {
@@ -18,8 +26,8 @@ public:
     const QString &vorname, int personalnummer, int stundenzahl, double gehalt,Angestellter::AngestellterType zeichen);
     QVector<QString> PersonalenRefresh() const;
     void Personaldelete(int index);
-    void CSVSpeichern() const ;
-    void CSVLaden();
+    void JSONSpeichern();
+    void JSONLaden();
 
      QVector<Angestellter*> AngestellterListe;
 

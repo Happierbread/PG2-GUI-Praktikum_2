@@ -12,7 +12,7 @@ class PersonWindow : public QDialog
     Q_OBJECT
 
 public:
-    explicit PersonWindow(QWidget *parent = nullptr);
+    explicit PersonWindow(Personalverwaltung &verwaltung, QWidget *parent = nullptr);
     ~PersonWindow();
     void addPerson();
     void removePerson();
@@ -27,7 +27,7 @@ private slots:
 
 private:
     Ui::PersonWindow *ui;
-    Personalverwaltung m_personalverwaltung;
+    Personalverwaltung &m_personalverwaltung;
 };
 
 #endif // PERSONWINDOW_H

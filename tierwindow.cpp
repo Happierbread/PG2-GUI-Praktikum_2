@@ -2,9 +2,10 @@
 #include "ui_tierwindow.h"
 #include "tierdialog.h"
 
-TierWindow::TierWindow(QWidget *parent)
+TierWindow::TierWindow(Tierverwaltung &verwaltung,QWidget *parent)
     : QDialog(parent)
-    , ui(new Ui::TierWindow)
+    , ui(new Ui::TierWindow),
+m_tierverwaltung(verwaltung)
 {
     ui->setupUi(this);
     connect(ui->Push_neu, &QAbstractButton::clicked, this, &TierWindow::addTier);

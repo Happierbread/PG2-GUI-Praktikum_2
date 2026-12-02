@@ -12,7 +12,7 @@ class TierWindow : public QDialog
     Q_OBJECT
 
 public:
-    explicit TierWindow(QWidget *parent = nullptr);
+    explicit TierWindow(Tierverwaltung &verwaltung,QWidget *parent = nullptr);
     ~TierWindow();
 private slots:
     void addTier();
@@ -23,7 +23,7 @@ private slots:
 
 private:
     Ui::TierWindow *ui;
-    Tierverwaltung m_tierverwaltung;
+    Tierverwaltung &m_tierverwaltung;
 
 };
 

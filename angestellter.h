@@ -12,6 +12,7 @@ public:
     };
     Angestellter(const QString &nachname, const QString &vorname,
     int personalnummer, int stundenzahl, double gehalt, AngestellterType zeichen);
+    virtual ~Angestellter();
 
     virtual QString PersonalenAnzeigen();
     virtual void CSVline(QTextStream &outputfilestream)=0;

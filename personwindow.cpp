@@ -2,14 +2,17 @@
 #include "persondialog.h"
 #include "ui_personwindow.h"
 
-PersonWindow::PersonWindow(QWidget *parent)
+PersonWindow::PersonWindow(Personalverwaltung &verwaltung, QWidget *parent)
     : QDialog(parent)
-    , ui(new Ui::PersonWindow)
+    , ui(new Ui::PersonWindow),
+    m_personalverwaltung(verwaltung)
 {
     ui->setupUi(this);
     connect(ui->Push_neu, &QAbstractButton::clicked, this, &PersonWindow::addPerson);
     connect(ui->Push_ok, &QAbstractButton::clicked, this, &QWidget::close);
 }
+
+
 
 PersonWindow::~PersonWindow()
 {

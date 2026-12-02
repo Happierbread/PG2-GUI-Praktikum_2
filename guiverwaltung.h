@@ -21,6 +21,10 @@ public:
 private slots:
     void On_Tierwindow_Clicked();
     void On_Personalwindow_Clicked();
+    void Action_TierJsonSpeichern_Triggered();
+    void Action_PersonalJsonSpeichern_Triggered();
+    void Action_TierJsonLaden_Triggered();
+    void Action_PersonalJsonLaden_Triggered();
 
     //tier
     // void On_TierSpeichern_Clicked();
@@ -39,6 +43,7 @@ private slots:
 
 private:
     Ui::guiverwaltung *ui;
+    Tierverwaltung m_tierverwaltung;
     Personalverwaltung m_personalverwaltung;
 };
 #endif // GUIVERWALTUNG_H

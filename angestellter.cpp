@@ -9,6 +9,8 @@ Angestellter::Angestellter(const QString &nachname, const QString &vorname, int 
     zeichen(zeichen)
 {}
 
+Angestellter::~Angestellter()=default;
+
 QString Angestellter::PersonalenAnzeigen()
 {
     QString result;

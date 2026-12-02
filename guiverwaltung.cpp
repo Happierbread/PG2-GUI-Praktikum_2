@@ -11,24 +11,11 @@ guiverwaltung::guiverwaltung(QWidget *parent)
     ui->setupUi(this);
     connect(ui->Push_Tierverwaltung, &QAbstractButton::clicked, this, &guiverwaltung::On_Tierwindow_Clicked);
     connect(ui->Push_Personverwaltung, &QAbstractButton::clicked, this, &guiverwaltung::On_Personalwindow_Clicked);
-    // //animalverwaltung
-    // connect(ui->CreateSauege, &QAbstractButton::clicked, this, &guiverwaltung::On_Sauegetier_Clicked);
-    // connect(ui->CreateReptil, &QAbstractButton::clicked, this, &guiverwaltung::On_Reptil_Clicked);
-    // connect(ui->CreateVogel, &QAbstractButton::clicked, this, &guiverwaltung::On_Vogel_Clicked);
-    // //animalAnzeigen
-    // connect(ui->TiereLaden, &QAbstractButton::clicked, this, &guiverwaltung::On_TierLaden_Clicked);
-    // connect(ui->Tierespeichern, &QAbstractButton::clicked, this, &guiverwaltung::On_TierSpeichern_Clicked);
-    // connect(ui->TiereRefresh, &QAbstractButton::clicked, this, &guiverwaltung::On_TierRefresh_Clicked);
-
-    // //Personenverwaltung
-    // connect(ui->CreateVerwaltung, &QAbstractButton::clicked, this, &guiverwaltung::On_Verwaltung_Clicked);
-    // connect(ui->CreateWissenschaftler, &QAbstractButton::clicked, this, &guiverwaltung::On_Wissenschaftler_Clicked);
-    // connect(ui->CreateRanger, &QAbstractButton::clicked, this, &guiverwaltung::On_Ranger_Clicked);
-    // //personenAnzeigen
-    // connect(ui->PersonenLaden, &QAbstractButton::clicked, this, &guiverwaltung::On_CSVLaden_Clicked);
-    // connect(ui->PersonenSpeichern, &QAbstractButton::clicked, this, &guiverwaltung::On_CSVSpeichern_Clicked);
-    // connect(ui->PersonenRefresh, &QAbstractButton::clicked, this, &guiverwaltung::On_PersonenRefresh_Clicked);
-
+    connect(ui->actionTiere_speichern_JSON, &QAction::triggered,this, &guiverwaltung::Action_TierJsonSpeichern_Triggered);
+    connect(ui->actionPersonen_speichern_JSON, &QAction::triggered,this, &guiverwaltung::Action_PersonalJsonSpeichern_Triggered);
+    connect(ui->actionTiere_laden_JSON, &QAction::triggered,this, &guiverwaltung::Action_TierJsonLaden_Triggered);
+    connect(ui->actionPersonen_laden_JSON, &QAction::triggered,this, &guiverwaltung::Action_PersonalJsonLaden_Triggered);
+    connect(ui->actionBeenden, &QAction::triggered,this,&QWidget::close);
 
 }
 
@@ -39,97 +26,34 @@ guiverwaltung::~guiverwaltung()
 
 void guiverwaltung::On_Tierwindow_Clicked()
 {
-    TierWindow window(this);
+    TierWindow window(m_tierverwaltung,this);
     window.exec();
 
 }
 
 void guiverwaltung::On_Personalwindow_Clicked()
 {
-    PersonWindow window(this);
+    PersonWindow window(m_personalverwaltung,this);
     window.exec();
 }
-// void guiverwaltung::On_TierSpeichern_Clicked()
-// {
-//     vector<string> alleTiere = m_tierverwaltung.refresh();
-//     if(!alleTiere.empty()){
-//     m_tierverwaltung.BinaerSpeichern();
-//     }
-// }
 
-// void guiverwaltung::On_TierLaden_Clicked()
-// {
-//     m_tierverwaltung.BinaerLaden();
-// }
+void guiverwaltung::Action_TierJsonSpeichern_Triggered()
+{
+    m_tierverwaltung.JSONSpeichern();
+}
 
-// void guiverwaltung::On_TierRefresh_Clicked()
-// {
-//     ui->ListTiere->clear();
-//     vector<string> alleTiere = m_tierverwaltung.refresh();
-//     for (const string& tier : alleTiere)
-//     {
-//         ui->ListTiere->addItem(QString::fromStdString(tier));
-//     }
-// }
+void guiverwaltung::Action_PersonalJsonSpeichern_Triggered()
+{
+    m_personalverwaltung.JSONSpeichern();
+}
 
-// void guiverwaltung::Clear_NormalTiere()
-// {
-//     ui->LineBezeichnung->clear();
-//     ui->SpinAnzahl->setValue(0);
-//     ui->CheckRaubtier->setChecked(false);
-//     ui->CheckGefaehrdet->setChecked(false);
-// }
+void guiverwaltung::Action_TierJsonLaden_Triggered()
+{
+    m_tierverwaltung.JSONLaden();
+}
 
-// void guiverwaltung::On_Ranger_Clicked()
-// {
+void guiverwaltung::Action_PersonalJsonLaden_Triggered()
+{
+m_personalverwaltung.JSONLaden();
+}
 
-
-
-//     //reset normal
-//     Clear_Personal();
-//     ui->LineRevier->clear();
-//     ui->LineEinsatz->clear();
-// }
-
-// void guiverwaltung::On_Verwaltung_Clicked()
-// {
-
-
-//     Clear_Personal();
-//     ui->LineAbteilung->clear();
-//     ui->LineBuero->clear();
-// }
-
-// void guiverwaltung::On_Wissenschaftler_Clicked()
-// {
-//     //normal
-
-
-//     Clear_Personal();
-//     ui->LineFachgebiet->clear();
-//     ui->SpinAnzahl->clear();
-// }
-
-// void guiverwaltung::On_CSVSpeichern_Clicked()
-// {
-// m_personalverwaltung.CSVSpeichern();
-// }
-
-// void guiverwaltung::On_CSVLaden_Clicked()
-// {
-// m_personalverwaltung.CSVLaden();
-// }
-
-// void guiverwaltung::On_PersonenRefresh_Clicked()
-// {
-
-// }
-
-// void guiverwaltung::Clear_Personal()
-// {
-//     ui->LineVorname->clear();
-//     ui->LineNachname->clear();
-//     ui->SpinPersonalnum->setValue(0);
-//     ui->SpinStundenzahl->setValue(0);
-//     ui->SpinDoubleGehalt->setValue(0);
-// }
